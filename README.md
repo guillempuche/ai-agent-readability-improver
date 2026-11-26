@@ -12,6 +12,8 @@ Use this agent to improve code readability through renaming, comments, and white
 /plugin install readability-improver@guillempuche-ai-agent-readability-improver
 ```
 
+In Codex, copy [`codex/agents/readability-improver.toml`](codex/agents/readability-improver.toml) into `.codex/agents/` (project) or `~/.codex/agents/` (personal); Codex plugins cannot install agents.
+
 ## Part of AI Standards
 
 This agent is also available in the [ai-standards](https://github.com/guillempuche/ai-standards) bundle with other skills and agents.
