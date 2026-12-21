@@ -5,11 +5,7 @@ Use this agent to improve code readability through renaming, comments, and white
 ## Install
 
 ```bash
-# Add marketplace (uses repo slug)
-/plugin marketplace add guillempuche/ai-agent-readability-improver
-
-# Install plugin (plugin name is topic-only)
-/plugin install readability-improver@guillempuche-ai-agent-readability-improver
+/plugin install readability-improver --marketplace guillempuche/ai-agent-readability-improver
 ```
 
 In Codex, copy [`codex/agents/readability-improver.toml`](codex/agents/readability-improver.toml) into `.codex/agents/` (project) or `~/.codex/agents/` (personal); Codex plugins cannot install agents.
