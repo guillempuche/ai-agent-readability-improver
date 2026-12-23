@@ -9,6 +9,7 @@ Use this agent to improve code readability through renaming, comments, and white
 ```
 
 In Codex, copy [`codex/agents/readability-improver.toml`](codex/agents/readability-improver.toml) into `.codex/agents/` (project) or `~/.codex/agents/` (personal); Codex plugins cannot install agents.
+In OpenCode, copy [`opencode/agents/readability-improver.md`](opencode/agents/readability-improver.md) into `.opencode/agents/` (project) or `~/.config/opencode/agents/` (personal); it names no model, so the agent runs on the session's.
 
 ## Part of AI Standards
 
